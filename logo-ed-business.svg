@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="t d">
+<title id="t">ED BUSINESS ENTERTAINMENT</title><desc id="d">Logotipo dourado e preto com monograma ED e onda sonora.</desc>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#f3d58a"/><stop offset="1" stop-color="#b9852d"/></linearGradient></defs>
+<rect width="720" height="220" rx="28" fill="#0b0c10"/>
+<rect x="28" y="28" width="164" height="164" rx="28" fill="url(#g)"/>
+<path d="M62 72h86v22H88v17h52v21H88v18h62v22H62z" fill="#111217"/>
+<path d="M150 70h20v80h-20z" fill="#111217" opacity=".0"/>
+<g fill="none" stroke="#111217" stroke-width="7" stroke-linecap="round"><path d="M155 78v64"/><path d="M166 91v38"/><path d="M177 102v16"/></g>
+<text x="222" y="103" fill="#f6f3ed" font-family="Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="1">ED BUSINESS</text>
+<text x="225" y="145" fill="#d6a747" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="8">ENTERTAINMENT</text>
+<path d="M225 164h430" stroke="#383029" stroke-width="2"/>
+<text x="225" y="190" fill="#a6a9b2" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">MUSIC DISTRIBUTION</text>
+</svg>
